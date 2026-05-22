@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hireism Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">H</span>
+                <h2>Hireism</h2>
+            </div>
+            <nav class="menu">
+                <a href="#" class="menu-item active"><i class="fa-solid fa-table-columns"></i> Dashboard</a>
+                <a href="#" class="menu-item"><i class="fa-solid fa-user-plus"></i> Recruitment</a>
+                <a href="#" class="menu-item"><i class="fa-solid fa-calendar-check"></i> Interview</a>
+                <a href="#" class="menu-item"><i class="fa-solid fa-id-card"></i> Onboarding</a>
+                <a href="#" class="menu-item"><i class="fa-solid fa-list-check"></i> Interview Task</a>
+                <a href="#" class="menu-item"><i class="fa-solid fa-calendar-days"></i> Appointments</a>
+                <a href="#" class="menu-item"><i class="fa-solid fa-graduation-cap"></i> Training</a>
+            </nav>
+            <div class="logout">
+                <a href="#" class="menu-item"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-header">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search something...">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <button class="btn-add">Add New <i class="fa-solid fa-chevron-down"></i></button>
+            </header>
+
+            <section class="welcome-banner">
+                <div class="banner-text">
+                    <h1>Good Morning Sara</h1>
+                    <p>You have 75 new applications. It is a lot of work for today! So lets start.</p>
+                    <button class="btn-review">Review It</button>
+                </div>
+                <div class="banner-img">
+                    <img src="https://i.ibb.co/v4YmNkk/banner-char.png" alt="Illustration" onerror="this.style.display='none'">
+                    <div class="vector-bg"></div>
+                </div>
+            </section>
+
+            <section class="section-container">
+                <div class="section-header">
+                    <h3>You Need to hire</h3>
+                    <a href="#" class="view-all">View All</a>
+                </div>
+                <div class="hire-cards">
+                    <div class="card card-purple">
+                        <div class="card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                        <h4>Content designers</h4>
+                        <p>(5 Candidates)</p>
+                    </div>
+                    <div class="card card-orange">
+                        <div class="card-icon"><i class="fa-code"></i></div>
+                        <h4>PHP Developers</h4>
+                        <p>(8 Candidates)</p>
+                    </div>
+                    <div class="card card-pink">
+                        <div class="card-icon"><i class="fa-solid fa-bezier-curve"></i></div>
+                        <h4>UI/UX Designer</h4>
+                        <p>(5 Candidates)</p>
+                    </div>
+                    <div class="card card-cyan">
+                        <div class="card-icon"><i class="fa-brands fa-apple"></i></div>
+                        <h4>iOS Developer</h4>
+                        <p>(10 Candidates)</p>
+                    </div>
+                    <div class="card card-blue">
+                        <div class="card-icon"><i class="fa-brands fa-android"></i></div>
+                        <h4>Android Developer</h4>
+                        <p>(10 Candidates)</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-container">
+                <div class="section-header">
+                    <h3>Recruitment Progress</h3>
+                    <div class="table-actions">
+                        <i class="fa-solid fa-sliders filter-icon"></i>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                </div>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Full Name</th>
+                                <th>Designation</th>
+                                <th>Status</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>John Doe</td>
+                                <td>UI/UX Designer</td>
+                                <td><span class="status tech-interview">Tech Interview</span></td>
+                                <td><i class="fa-solid fa-ellipsis-vertical action-dot"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Sam Emmanuel</td>
+                                <td>UI/UX Designer</td>
+                                <td><span class="status task">Task</span></td>
+                                <td><i class="fa-solid fa-ellipsis-vertical action-dot"></i></td>
+                            </tr>
+                            <tr class="selected-row">
+                                <td>John Samuel</td>
+                                <td>PHP Developer</td>
+                                <td><span class="status resume-review">Resume Review</span></td>
+                                <td><i class="fa-solid fa-ellipsis-vertical action-dot"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Sam Emmanuel</td>
+                                <td>UI/UX Designer</td>
+                                <td><span class="status task">Task</span></td>
+                                <td><i class="fa-solid fa-ellipsis-vertical action-dot"></i></td>
+                            </tr>
+                            <tr>
+                                <td>John Doe</td>
+                                <td>Content Designer</td>
+                                <td><span class="status final-interview">Final Interview</span></td>
+                                <td><i class="fa-solid fa-ellipsis-vertical action-dot"></i></td>
+                            </tr>
+                            <tr>
+                                <td>John Samuel</td>
+                                <td>PHP Developer</td>
+                                <td><span class="status resume-review">Resume Review</span></td>
+                                <td><i class="fa-solid fa-ellipsis-vertical action-dot"></i></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <aside class="right-sidebar">
+            <div class="profile-header">
+                <div class="profile-actions">
+                    <i class="fa-solid fa-gear"></i>
+                    <i class="fa-solid fa-bell notification-badge"></i>
+                </div>
+                <div class="profile-info">
+                    <div class="profile-text">
+                        <h4>Sara Abraham</h4>
+                        <a href="#">View profile</a>
+                    </div>
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sara" class="avatar">
+                </div>
+            </div>
+
+            <div class="right-section">
+                <div class="section-header">
+                    <h3>Schedule Calendar</h3>
+                    <div class="calendar-nav">
+                        <i class="fa-solid fa-chevron-left"></i>
+                        <i class="fa-solid fa-chevron-right"></i>
+                        <span class="month-tag"><i class="fa-solid fa-calendar-days"></i> May</span>
+                    </div>
+                </div>
+                <div class="calendar-days">
+                    <div class="day-card"><span>Mon</span><strong>22</strong></div>
+                    <div class="day-card"><span>Tue</span><strong>23</strong></div>
+                    <div class="day-card active-day"><span>Wed</span><strong>24</strong></div>
+                    <div class="day-card"><span>Thu</span><strong>23</strong></div>
+                    <div class="day-card"><span>Fri</span><strong>23</strong></div>
+                </div>
+            </div>
+
+            <div class="right-section expansion-list">
+                <div class="section-header">
+                    <h3>New Applicants</h3>
+                    <a href="#" class="view-all">View All</a>
+                </div>
+                <div class="applicant-items">
+                    <div class="applicant-item">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User" class="item-avatar">
+                        <div class="item-details">
+                            <h4>Mike Tyson</h4>
+                            <p>Applied for <span>IOS Developer</span></p>
+                        </div>
+                        <div class="item-actions">
+                            <i class="fa-solid fa-comment-dots icon-msg"></i>
+                            <i class="fa-solid fa-phone icon-phone"></i>
+                        </div>
+                    </div>
+                    <div class="applicant-item">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="User" class="item-avatar">
+                        <div class="item-details">
+                            <h4>Zara Thomas</h4>
+                            <p>Applied for <span>Content Designer</span></p>
+                        </div>
+                        <div class="item-actions">
+                            <i class="fa-solid fa-comment-dots icon-msg"></i>
+                            <i class="fa-solid fa-phone icon-phone"></i>
+                        </div>
+                    </div>
+                    <div class="applicant-item">
+                        <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="User" class="item-avatar">
+                        <div class="item-details">
+                            <h4>Neenu Abraham</h4>
+                            <p>Applied for <span>Content Designer</span></p>
+                        </div>
+                        <div class="item-actions">
+                            <i class="fa-solid fa-comment-dots icon-msg"></i>
+                            <i class="fa-solid fa-phone icon-phone"></i>
+                        </div>
+                    </div>
+                    <div class="applicant-item">
+                        <img src="https://randomuser.me/api/portraits/men/41.jpg" alt="User" class="item-avatar">
+                        <div class="item-details">
+                            <h4>John Samuel</h4>
+                            <p>Applied for <span>IOS Developer</span></p>
+                        </div>
+                        <div class="item-actions">
+                            <i class="fa-solid fa-comment-dots icon-msg"></i>
+                            <i class="fa-solid fa-phone icon-phone"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-section">
+                <div class="section-header">
+                    <h3>Ready For Training</h3>
+                    <a href="#" class="view-all">View All</a>
+                </div>
+                <div class="training-cards">
+                    <div class="t-card">
+                        <img src="https://randomuser.me/api/portraits/men/81.jpg" alt="User">
+                        <h4>Mike Tyson</h4>
+                        <p>IOS Developer</p>
+                        <button class="btn-train">Start Training</button>
+                    </div>
+                    <div class="t-card">
+                        <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="User">
+                        <h4>Samuel John</h4>
+                        <p>Android Developer</p>
+                        <button class="btn-train">Start Training</button>
+                    </div>
+                    <div class="t-card">
+                        <img src="https://randomuser.me/api/portraits/women/90.jpg" alt="User">
+                        <h4>Jiya George</h4>
+                        <p>UI/UX Designer</p>
+                        <button class="btn-train">Start Training</button>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+    </div>
+
+</body>
+</html> 
